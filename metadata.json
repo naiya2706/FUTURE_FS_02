@@ -1,0 +1,6 @@
+{
+  "name": "Dakshin Bhavan CRM",
+  "description": "A clean, minimal, and highly efficient Mini CRM system for the Dakshin Bhavan South Indian restaurant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
